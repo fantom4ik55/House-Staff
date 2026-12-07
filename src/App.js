@@ -7,6 +7,7 @@ import Categories from "./components/Categories";
 import ShowRullItem from "./components/ShowRullItem";
 import Banner from "./components/BannerTop";
 import Cart from "./pages/Cart/Cart";
+import BrandMarquee from "./components/BrandMarquee/BrandMarquee";
 
 class App extends React.Component {
   constructor(props) {
@@ -112,7 +113,8 @@ class App extends React.Component {
           <Route
             path="/"
             element={
-              <div className="wrapper">
+              <main>
+                <div className="wrapper">
                 <Banner />
                 <Categories
                   chooseCategory={this.chooseCategory}
@@ -130,12 +132,14 @@ class App extends React.Component {
                     onAdd={this.addToOrder}
                   />
                 )}
-                <Footer />
-              </div>
+               </div>
+                <BrandMarquee/> 
+              </main> 
             }
           />
           <Route path="/cart" element={<Cart {...cartProps} />} />
         </Routes>
+         <Footer />
       </>
     );
   }

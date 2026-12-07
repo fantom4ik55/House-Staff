@@ -1,0 +1,124 @@
+.brand-marquee {
+  width: 100%;
+  margin: 40px 0;
+  padding: 18px 0;
+  background-color: var(--color-gray--200); 
+  overflow: hidden;
+  position: relative;
+}
+
+.brand-marquee::before,
+.brand-marquee::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 80px;
+  z-index: 2;
+  pointer-events: none;
+}
+.brand-marquee::before {
+  left: 0;
+  background: linear-gradient(to right, var(--color-gray--200), transparent);
+}
+.brand-marquee::after {
+  right: 0;
+  background: linear-gradient(to left, var(--color-gray--200), transparent);
+}
+
+.brand-marquee__viewport {
+  overflow: hidden;
+  width: 100%;
+}
+ 
+.brand-marquee__track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+.brand-marquee__track:hover {
+  animation-play-state: paused;
+}
+ 
+.brand-marquee__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;               
+  margin-right: 48px;       
+  flex-shrink: 0;
+  color: var(--color-gray--500);
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.brand-marquee__item:hover {
+  color: var(--color-red);
+}
+
+.brand-marquee__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  min-width: 28px;
+  flex-shrink: 0;
+  font-size: 26px;
+  line-height: 1;
+}
+
+.brand-marquee__icon svg {
+  height: 28px;
+  width: auto;
+  display: block;
+}
+
+.brand-marquee__name {
+  font-family: "Montserrat", system-ui, sans-serif;
+}
+ 
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-marquee {
+    margin: 24px 0;
+    padding: 14px 0;
+  }
+  .brand-marquee::before,
+  .brand-marquee::after {
+    width: 40px;
+  }
+  .brand-marquee__track {
+    animation-duration: 22s;
+  }
+  .brand-marquee__item {
+    margin-right: 28px;
+    font-size: 14px;
+  }
+  .brand-marquee__icon {
+    height: 22px;
+    min-width: 22px;
+    font-size: 20px;
+  }
+  .brand-marquee__icon svg {
+    height: 22px;
+  }
+}
+ 
+@media (prefers-reduced-motion: reduce) {
+  .brand-marquee__track {
+    animation: none;
+  }
+}

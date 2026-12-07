@@ -1,7 +1,7 @@
 /* ============ CART PAGE ============ */
 .cart-page {
-  padding-top: 100px; /* отступ под фиксированный header */
-  min-height: 100vh;
+  padding-top: 100px; 
+ 
 }
 
 .cart-page h1 {
