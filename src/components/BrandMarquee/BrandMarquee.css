@@ -64,16 +64,13 @@
 .brand-marquee__icon {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  height: 28px;
-  min-width: 28px;
+  justify-content: center; 
   flex-shrink: 0;
   font-size: 26px;
   line-height: 1;
 }
 
-.brand-marquee__icon svg {
-  height: 28px;
+.brand-marquee__icon svg { 
   width: auto;
   display: block;
 }
