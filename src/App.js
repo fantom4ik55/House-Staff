@@ -2,6 +2,7 @@ import React from "react";
 import { Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import Social from "./components/Social";
 import Items from "./components/items";
 import Categories from "./components/Categories";
 import ShowRullItem from "./components/ShowRullItem";
@@ -134,12 +135,14 @@ class App extends React.Component {
                 )}
                </div>
                 <BrandMarquee/> 
+                
               </main> 
             }
           />
           <Route path="/cart" element={<Cart {...cartProps} />} />
         </Routes>
          <Footer />
+         <Social/>
       </>
     );
   }
