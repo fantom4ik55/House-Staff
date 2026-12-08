@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/House-Staff/static/css/main.9792ae9b.css",
-    "main.js": "/House-Staff/static/js/main.43f8841b.js",
+    "main.css": "/House-Staff/static/css/main.9be95b97.css",
+    "main.js": "/House-Staff/static/js/main.f49423ea.js",
     "static/media/bg.jpeg": "/House-Staff/static/media/bg.e93076dc069df05ddbb2.jpeg",
     "index.html": "/House-Staff/index.html",
-    "main.9792ae9b.css.map": "/House-Staff/static/css/main.9792ae9b.css.map",
-    "main.43f8841b.js.map": "/House-Staff/static/js/main.43f8841b.js.map"
+    "main.9be95b97.css.map": "/House-Staff/static/css/main.9be95b97.css.map",
+    "main.f49423ea.js.map": "/House-Staff/static/js/main.f49423ea.js.map"
   },
   "entrypoints": [
-    "static/css/main.9792ae9b.css",
-    "static/js/main.43f8841b.js"
+    "static/css/main.9be95b97.css",
+    "static/js/main.f49423ea.js"
   ]
 }
