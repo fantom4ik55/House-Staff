@@ -3,6 +3,7 @@ import { FaShoppingBasket } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import Order from "./Order";
 import Close from "./Close";
+import BurgerMenu from "./BurgerMenu/BurgerMenu"; 
 
 const showOrders = (props) => {
   let summa = 0;
@@ -27,7 +28,7 @@ export default function Header(props) {
   const isItems = ordersLength > 0 ? "badge" : "";
   const countItems = ordersLength > 0 ? ordersLength : 0;
 const base = process.env.PUBLIC_URL || '' 
- 
+ const isLogged = !!localStorage.getItem("house-staff-user");
   return (
     <header>
       <div className="shop-cart-wrapper">
@@ -40,11 +41,13 @@ const base = process.env.PUBLIC_URL || ''
             />
             {ordersLength > 0 && <span>{countItems}</span>}
           </div>
-          <ul className="nav">
-            <li>Про нас</li>
-            <li>Контакты</li>
-            <li>Кабинет</li>
+          <ul className="nav"> 
+            <li><Link to="/about" className="nav__link">Про нас</Link></li>
+            <Link to={isLogged ? "/account" : "/login"} className="nav__link">
+            {isLogged ? "Кабинет" : "Войти"}
+          </Link>
           </ul>
+          <BurgerMenu/>
         </div>
 
         {cartOpen && (
