@@ -9,6 +9,7 @@ import ShowRullItem from "./components/ShowRullItem";
 import Banner from "./components/BannerTop";
 import Cart from "./pages/Cart/Cart";
 import BrandMarquee from "./components/BrandMarquee/BrandMarquee";
+import CookieConsent from "./components/CookieConsent/CookieConsent";
 
 class App extends React.Component {
   constructor(props) {
@@ -143,6 +144,7 @@ class App extends React.Component {
         </Routes>
          <Footer />
          <Social/>
+         <CookieConsent/>
       </>
     );
   }

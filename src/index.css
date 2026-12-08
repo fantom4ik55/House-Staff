@@ -39,12 +39,9 @@ html {
   -webkit-scroll-behavior: smooth; /* Safari */
 }
 
-body {
-  background-color: var(--white);
+body { 
   color: var(--color-body);
-  font-family:
-    "Montserrat",
-    system-ui,
+  font-family:  "Montserrat", system-ui,
     -apple-system,
     sans-serif;
   font-weight: 400;
@@ -53,6 +50,11 @@ body {
   -moz-osx-font-smoothing: grayscale;
   overscroll-behavior-y: none; /* отключает «отскок» страницы на iOS/Android */
   -webkit-overflow-scrolling: touch; /* инерционный скролл на iOS */
+   background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(99, 102, 241, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(239, 68, 68, 0.08), transparent 55%),
+    linear-gradient(180deg, #f6f7f9 0%, #ffffff 40%, #f6f7f9 100%);
+  background-attachment: fixed;
 }
 
 .wrapper {
