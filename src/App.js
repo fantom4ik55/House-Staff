@@ -144,9 +144,9 @@ class App extends React.Component {
         </Routes>
          <Footer />
          <Social/>
-          
+         <div className="wrapper">
             <CookieConsent/>
-         
+         </div>
       </>
     );
   }
