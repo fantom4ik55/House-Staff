@@ -1,11 +1,9 @@
 .cookie {
   position: fixed;
-  left: 20px;
-  right: 20px;
+  left: 50%; 
   bottom: 20px;
-  z-index: 9998;
-
-  /* стекло */
+  transform: translate(-50%, 0);
+  z-index: 9998; 
   background: rgba(255, 255, 255, 0.55);
   -webkit-backdrop-filter: blur(18px) saturate(160%);
   backdrop-filter: blur(18px) saturate(160%);
@@ -42,7 +40,7 @@
 }
 
 .cookie__text {
-  flex: 1 1 400px;
+  flex: 1 1 0;
   min-width: 0;
 }
 
@@ -106,9 +104,7 @@
 }
 
 @media (max-width: 768px) {
-  .cookie {
-    left: 10px;
-    right: 10px;
+  .cookie { 
     bottom: 10px;
     padding: 16px;
     border-radius: var(--radius-md);
