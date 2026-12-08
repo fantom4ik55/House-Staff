@@ -4,7 +4,7 @@ function Social  ()  {
     
   return(
     <div className='social'>
-        <Link to="#">
+        <Link to="https://max.ru/"  target="_blank" > 
              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="40" height="40">
                 <defs>
                     <linearGradient id="b">
@@ -47,7 +47,7 @@ function Social  ()  {
                 />
                 </svg>
         </Link>
-        <Link to="#">
+        <Link to="https://t.me/" target="_blank">
                  <svg
       xmlns="http://www.w3.org/2000/svg"
       xmlnsXlink="http://www.w3.org/1999/xlink"

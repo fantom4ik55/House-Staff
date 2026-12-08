@@ -1,0 +1,141 @@
+.cookie {
+  position: fixed;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9998;
+
+  /* стекло */
+  background: rgba(255, 255, 255, 0.55);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: var(--radius-lg);
+  box-shadow:
+    0 8px 32px rgba(17, 24, 39, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+
+  padding: 20px;
+  animation: cookieIn 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes cookieIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cookie__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cookie__text {
+  flex: 1 1 400px;
+  min-width: 0;
+}
+
+.cookie__text h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-body);   /* было var(--white) — на белом стекле не видно */
+  margin-bottom: 4px;
+}
+
+.cookie__text p {
+  font-size: 13px;
+  color: var(--color-gray--500);
+  line-height: 1.45;
+}
+
+.cookie__actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.cookie__btn {
+  padding: 11px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  white-space: nowrap;
+}
+
+/* «Только необходимые» — полупрозрачное стекло */
+.cookie__btn--ghost {
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--color-gray--500);
+  border-color: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.cookie__btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: var(--color-gray--500);
+}
+
+/* «Принять все» — красная, как основные CTA */
+.cookie__btn--primary {
+  background: var(--color-red);
+  color: var(--white);
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.35);
+}
+
+.cookie__btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(239, 68, 68, 0.45);
+}
+
+@media (max-width: 768px) {
+  .cookie {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    padding: 16px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.7);
+    -webkit-backdrop-filter: blur(14px) saturate(150%);
+    backdrop-filter: blur(14px) saturate(150%);
+  }
+  .cookie__inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .cookie__actions {
+    flex-direction: column-reverse;
+  }
+  .cookie__btn {
+    width: 100%;
+    padding: 12px;
+  }
+}
+
+/* fallback, если backdrop-filter не поддерживается */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .cookie {
+    background: rgba(255, 255, 255, 0.95);
+  }
+  .cookie__btn--ghost {
+    background: var(--color-gray--200);
+  }
+}
