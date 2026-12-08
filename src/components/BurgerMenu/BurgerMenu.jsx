@@ -69,7 +69,7 @@ class BurgerMenu extends React.Component {
 
   render() {
     const { open } = this.state;
-
+ const isLogged = !!localStorage.getItem("house-staff-user");
     return (
       <>
         <button
@@ -106,9 +106,9 @@ class BurgerMenu extends React.Component {
             <a href="#contacts" className="burger-menu__link" onClick={this.close}>
               Контакты
             </a>
-            <a href="#cabinet" className="burger-menu__link" onClick={this.close}>
-              Кабинет
-            </a>
+            <Link to={isLogged ? "/account" : "/login"} className="nav__link">
+              {isLogged ? "Кабинет" : "Войти"}
+            </Link>
           </nav>
         </div>
 
