@@ -42,20 +42,20 @@ class BrandPage extends React.Component {
           ← На главную
         </Link>
 
-        <header className="brand-page__hero">
+        <div className="brand-page__hero">
           <img src={brand.cover} alt={brand.name} />
           <div className="brand-page__hero-overlay" />
           <div className="brand-page__hero-content">
             <span>{brand.tagline}</span>
             <h1>{brand.name}</h1>
           </div>
-        </header>
+        </div>
 
         <div className="brand-page__filters">
           {CATEGORIES.map((c) => (
             <button
               key={c.id}
-              className={`brand-page__filter ${
+              className={`categories-item  ${
                 activeCategory === c.id ? "active" : ""
               }`}
               onClick={() => this.handleCategory(c.id)}

@@ -106,7 +106,7 @@ class BurgerMenu extends React.Component {
             <a href="#contacts" className="burger-menu__link" onClick={this.close}>
               Контакты
             </a>
-            <Link to={isLogged ? "/account" : "/login"} className="nav__link">
+            <Link to={isLogged ? "/account" : "/login"} className="burger-menu__link">
               {isLogged ? "Кабинет" : "Войти"}
             </Link>
           </nav>

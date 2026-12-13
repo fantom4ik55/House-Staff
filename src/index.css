@@ -225,6 +225,7 @@ header ul.nav li:hover {
   display: -webkit-box; /* старый iOS Safari */
   display: -webkit-flex;
   display: flex;
+  gap: 10px;
 }
 
 .shop-cart-svg {
